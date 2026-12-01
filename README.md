@@ -75,6 +75,14 @@ An end-to-end modern data engineering and business intelligence solution built e
 
 <img width="1464" height="643" alt="image" src="https://github.com/user-attachments/assets/fe339b89-a057-44ee-958f-d0d770c628d7" />
 
+## UI/UX & Visual Design Standards
+
+This report was designed using human-centered visual hierarchy and accessibility best practices to transform complex multi-currency and macroeconomic datasets into clear executive narratives:
+
+* **Visual Hierarchy & Grid Layout:** Structured using an F-pattern reading flow—placing interactive button slicers at the top, high-level KPI cards immediately below, and detailed trend/comparison charts in the primary focal area with consistent `16px` grid spacing.
+* **Color Theory & Accessibility:** Built with a high-contrast, colorblind-safe palette (deep navy `#003B5C`, slate teal `#007791`, sea green `#2E8B57`, and light neutral canvas `#F8FAFC`) meeting WCAG contrast guidelines for public-sector readability.
+* **Typography & Data Labels:** Standardized font hierarchy (`Segoe UI`) separating primary KPI metrics (`28pt` bold) from visual titles (`16pt`) and direct data labels (`10pt`) to minimize eye strain and eliminate redundant legends.
+* **Reusable JSON Theme Template:** Standardized via [`themes/executive_clean_theme.json`](themes/executive_clean_theme.json) to enforce consistent color palettes, typography, card borders, and padding across reports.
 
 ---
 
